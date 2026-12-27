@@ -1,0 +1,12 @@
+module logic_gates (
+input wire	  a,
+input wire	  b,
+output wire [5:0] y
+);
+assign y[0] = a & b;
+assign y[1] = a | b;
+assign y[2] = a ^ b;
+assign y[3] = ~(a & b);
+assign y[4] = ~(a | b);
+assign y[5] = ~(a ^ b);
+endmodule // logic_gates

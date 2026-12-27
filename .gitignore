@@ -1,0 +1,9 @@
+build/
+*.vcd
+*.fst
+*.fs
+*.log
+.project
+.metadata/
+.settings/
+*~
